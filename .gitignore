@@ -1,0 +1,25 @@
+# MATLAB autosaves and temporary files
+*.asv
+*.m~
+*.mlx~
+*.autosave
+
+# MATLAB generated folders
+slprj/
+sccprj/
+codegen/
+
+# MATLAB/Simulink cache files
+*.slxc
+*.mex*
+
+# Local scratch/output folders
+tmp/
+temp/
+output/
+
+# OS/editor metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
